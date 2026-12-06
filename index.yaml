@@ -9,6 +9,7 @@ modules:
   - https://github.com/SCNU-Vanguard/HalfHelmHead.git
   - https://github.com/SCNU-Vanguard/HalfHelmBase.git
   - https://github.com/SCNU-Vanguard/AtomUart.git
+  - https://github.com/SCNU-Vanguard/AtomCan.git
   - https://github.com/SCNU-Vanguard/TurtleHead.git
   - https://github.com/SCNU-Vanguard/TurtleBase.git
 bsps: []
