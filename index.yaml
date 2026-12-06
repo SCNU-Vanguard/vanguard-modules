@@ -4,7 +4,6 @@ modules:
   - https://github.com/SCNU-Vanguard/G4FricMotor.git
   - https://github.com/SCNU-Vanguard/NeckGimbal.git
   - https://github.com/SCNU-Vanguard/TriFricLauncher.git
-  - https://github.com/SCNU-Vanguard/SPVisionBridge.git
   - https://github.com/SCNU-Vanguard/SharedTopicFDCAN.git
   - https://github.com/SCNU-Vanguard/VescMotor.git
   - https://github.com/SCNU-Vanguard/HalfHelmHead.git

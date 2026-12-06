@@ -8,4 +8,3 @@ Included modules:
 - `SCNU-Vanguard/G4FricMotor`
 - `SCNU-Vanguard/NeckGimbal`
 - `SCNU-Vanguard/TriFricLauncher`
-- `SCNU-Vanguard/SPVisionBridge`
